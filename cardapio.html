@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meraki Sushi</title>
+    <link rel="shortcut icon" href="favicons/favicon-192.png" type="image/x-icon">
+    <link rel="stylesheet" href="cardapio.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body>
+    <header class="header">
+
+        <h2 class="logo-esquerda">
+            Meraki
+        </h2>
+
+        <nav class="menu-categorias">
+            <a href="#">Todos</a>
+            <a href="#sushi-tradicional">Sushi Tradicional</a>
+            <a href="#hot-fritos">Hot & Fritos</a>
+            <a href="#pokes">Pokes</a>
+            <a href="#burguers">Burguers</a>
+            <a href="#bebidas">Bebidas</a>
+        </nav>
+        <input type="text" id="search" placeholder="Buscar no cardápio...">
+        <button class="btn-login">Entrar com Google</button>
+        <h2 class="logo-direita">
+            Sushi
+        </h2>
+
+    </header>
+    <main>
+        <section class="navegacao">
+            <div class="conteudo">
+                <div class="texto">
+                    <a href="home.html">
+                        Inicio
+                    </a>
+                    <h1>
+                        Cardápio Completo
+                    </h1>
+                    <p>
+                        Carnes selecionadas, Acompanhamentos Especiais e Pratos preparados com excelência.
+                    </p>
+                    <div class="status-funcionamento">
+
+    <div class="status-info">
+        <span id="status-indicador" class="status-ponto"></span>
+
+        <strong id="status-restaurante">
+            Verificando...
+        </strong>
+
+        <span id="proximo-funcionamento"></span>
+    </div>
+
+    <details class="detalhes-horario">
+        <summary>Ver horários</summary>
+
+        <div class="lista-horarios">
+            <p><strong>DOM</strong> 19:00 às 23:00</p>
+            <p><strong>SEG</strong> Fechado</p>
+            <p><strong>TER</strong> 19:00 às 23:00</p>
+            <p><strong>QUA</strong> 19:00 às 23:00</p>
+            <p><strong>QUI</strong> 19:00 às 23:00</p>
+            <p><strong>SEX</strong> 19:00 às 23:00</p>
+            <p><strong>SÁB</strong> 19:00 às 23:00</p>
+        </div>
+    </details>
+
+</div>
+
+                </div>
+                <div>
+                    <img class="imagem" src="origem/header.png" alt="imagem de um prato especial">
+                </div>
+            </div>
+        </section>
+
+
+        <section id="todos" class="todos">
+            <h2 class="titulo">&#x1F525; Recomendados</h2>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/yakisoba-misto.png" alt="Imagem da comida yakisoba misto" loading="lazy">
+                    <h3>
+                        Yakisoba Misto
+                    </h3>
+                    <p>
+                        Care, Frango, Camarão, Macarrão e Legumes
+                    </p>
+                    <strong>
+                        R$ 42,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/camarao-crocante.png"  alt="Imagem da comida Camarão Crocante"
+                        loading="lazy">
+                    <h3>
+                        Camarão Crocante
+                    </h3>
+                    <p>
+                        15 Camarão empanado
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/batata-frita.png" alt="Imagem do lanche batata frita" loading="lazy">
+                    <h3>
+                        Batata Frita
+                    </h3>
+                    <p>
+                        150 Grama de batata fininha crocante
+                    </p>
+                    <strong>
+                        R$ 13,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/sunomono-pepino.png" alt="Imagem da comida sunomono pepino" loading="lazy">
+                    <h3>
+                        Sunomono Pepino
+                    </h3>
+                    <p>
+                        250 gramas de salada de pepino agrodoce, finalizado com gergelim torrado
+                    </p>
+                    <strong>
+                        R$ 17,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/sunomono-salmao.png" alt="Imagem da comida Sumono salmão" loading="lazy">
+                    <h3>
+                        Sunomono Salmão
+                    </h3>
+                    <p>
+                        250 gramas de salada de pepino agrodoce com Salmão, finalizado com gergelim torrado
+                    </p>
+                    <strong>
+                        R$ 24,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/sunomono-kani.png" alt="Imagem da comida sunomono kani" loading="lazy">
+                    <h3>
+                        Sunomono Kani
+                    </h3>
+                    <p>
+                        250 gramas de salada de pepino agrodoce com Kani, finalizado com gergelim torrado
+                    </p>
+                    <strong>
+                        R$ 19,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+        </section>
+        <section id="sushi-tradicional" class="sushi-tradicional">
+            <h2 class="titulo">&#x1F363;
+                Sushi Tradicional
+            </h2>
+            <h4>Uramaki</h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/uramaki-filadelfia.png" alt="Imagem da comida uramaki filadélfia" loading="lazy">
+                    <h3>
+                        Uramaki Filadélfia
+                    </h3>
+                    <p>
+                        Salmão e Cream Cheese, finalizado com cebolinha e gergelim
+                    </p>
+                    <strong>
+                        R$ 36,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/uramaki-camarao.png" alt="Imagem da comida uramaki camarão" loading="lazy">
+                    <h3>
+                        Uramaki Camarão
+                    </h3>
+                    <p>
+                        Camarão e Cream Cheese, finalizado com cebolinha e gergelim
+                    </p>
+                    <strong>
+                        R$ 36,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/uramaki-kani.png" alt="Imagem da comida uramaki kani" loading="lazy">
+                    <h3>
+                        Uramaki Kani
+                    </h3>
+                    <p>
+                        Kani e Cream Cheese, finalizado com cebolinha e gergelim
+                    </p>
+                    <strong>
+                        R$ 30,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/uramaki-sakebi.png" alt="Imagem da comida Uramaki Sakebi" loading="lazy">
+                    <h3>
+                        Uramaki Sakebi
+                    </h3>
+                    <p>
+                        Salmão, Camarão e Cream Cheese, finalizado com cebolinha e gergelim
+                    </p>
+                    <strong>
+                        R$ 36,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/uramaki-lyoto.png" alt="Imagem da comida Uramaki Lyoto" loading="lazy">
+                    <h3>
+                        Uramaki Lyoto
+                    </h3>
+                    <p>
+                        Salmão, Camarão, Kani e Cream Cheese, finalizado com cebolinha e gergelim
+                    </p>
+                    <strong>
+                        R$ 36,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/uramaki-salmao-kani.png" alt="Imagem da comida Uramaki Salmão Kani" loading="lazy">
+                    <h3>
+                        Uramaki Salmão Kani
+                    </h3>
+                    <p>
+                        Salmão, Kani, Cream Cheese e cebolinha
+                    </p>
+                    <strong>
+                        R$ 35,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/uramaki-camarao-crocante.png" alt="Imagem da comida Uramaki camarão crocante"
+                        loading="lazy">
+                    <h3>
+                        Uramaki Camarão Crocante
+                    </h3>
+                    <p>
+                        Camarão empanado e Cream Cheese, finalizado com cebolinha e gergelim
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/uramaki-ebi-royale.png" alt="Imagem da comida Uramaki ebi royale" loading="lazy">
+                    <h3>
+                        Uramaki Ebi Royale
+                    </h3>
+                    <p>
+                        10 Unidades de Uramaki recheado com Camarão empanado com Cream Cheese sob uma manta de Salmão
+                        Fresco
+                    </p>
+                    <strong>
+                        R$ 49,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <!-- Está faltando dois uramaki (18/02) -->
+            </ul>
+            <h4>Joy</h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/joy-passion-fruit.png" alt=" imagem da comida japonesa Joy Passion Fruit"
+                        loading="lazy">
+                    <h3>
+                        Joy Passion Fruit
+                    </h3>
+                    <p>
+                        4 Unidades Bolinho de Arroz envolto com Lamina de Salmão finalizado com Cream Cheese e Geleia de
+                        Maracujá
+                    </p>
+                    <strong>
+                        R$ 26,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/joy-filadelfia.png" alt="Imagem da comida joy filadélfia" loading="lazy">
+                    <h3>
+                        Joy Filadélfia
+                    </h3>
+                    <p>
+                        4 Unidades Bolinho de Arroz envolto de Lamina de Salmão e Cream Cheese no topo, finalizado com
+                        Cebolinha
+                    </p>
+                    <strong>
+                        R$ 26,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/joy-strawberry.png" alt="Imagem da comida Joy Strawberry" loading="lazy">
+                    <h3>
+                        Joy Strawberry
+                    </h3>
+                    <p>
+                        4 Unidades de bolinho de Arroz envolto com lamina de Salmão maçaricado e Cream Cheese no topo
+                        finalizado com cebolinha
+                    </p>
+                    <strong>
+                        R$ 26,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/joy-salmao-semi-grelhado.png" alt="Imagem da comida joy salmão semi grelhado"
+                        loading="lazy">
+                    <h3>
+                        Joy Salmão Semi Grelhado
+                    </h3>
+                    <p>
+                        4 Unidades Bolinho de Arroz envolto com Lamina de Salmão Maçaricado e Cream Cheese no topo,
+                        finalizado com Cebolinha
+                    </p>
+                    <strong>
+                        R$ 27,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/joy-ebi-ten.png" alt="Imagem da comida Joy ebi ten" loading="lazy">
+                    <h3>
+                        Joy Ebi Ten
+                    </h3>
+                    <p>
+                        4 Unidades de bolinho de Arroz envolto com lamina de Salmão com recheio de Camarão empanado com
+                        Cream Cheese, finalizado com cebolinha
+                    </p>
+                    <strong>
+                        27,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Combinados
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/combo-tokio.png" alt="Imagem da comida Combo Tokio" loading="lazy">
+                    <h3>
+                        Combo Tokio (29 Peças)
+                    </h3>
+                    <p>
+                        5 Hot Filadélfia, 5 Hot Ebi 2.0, 10 Urumaki Filadélfia laminado (sendo 5 flambado), 2 Joy
+                        strawberry, 2 joy Passion Fruit e 5 Urumaki Lyoto
+                    </p>
+                    <strong>
+                        R$ 125,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-yokohama.png" alt="Imagem da comida Combo Yokohama" loading="lazy">
+                    <h3>
+                        Combo Yokohama
+                    </h3>
+                    <p>
+                        20 Unidadedes de Hot Filadélfia finalizados com doritos, Geléia de pimenta, Geléia de Morango e
+                        Salmão
+                    </p>
+                    <strong>
+                        R$ 75,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="origem/combo-love-hot.png" alt="Imagem da comida Combo love hot temaki" loading="lazy">
+                    <h3>
+                        Combo Love Hot Temaki (Frito)
+                    </h3>
+                    <p>
+                        1 Hot Temaki Filadélfia, 1 Hot Temaki Camarão
+                    </p>
+                    <strong>
+                        76,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-tudo-cru.png" alt="Imagem da comida combo tudo cru" loading="lazy">
+                    <h3>
+                        Combo Tudo Cru (26 Peças)
+                    </h3>
+                    <p>
+                        4 Hossomaki Filadélfia, Hossomaki Camarão, 2 Niguiri Salmão, 4 Laminas de Sashami Salmão e 10
+                        Urumaki Camarão
+                    </p>
+                    <strong>
+                        R$ 94,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-nada-cru.png" alt="Imagem da comida combo nada cru" loading="lazy">
+                    <h3>
+                        Combo Nada Cru (22 Peças)
+                    </h3>
+                    <p>
+                        5 Urumaki Salmão grelhado, 5 Urumaki Camarão crocante, 10 Hot filadélfia, 2 Nuguri Salmão
+                        flambado
+                    </p>
+                    <strong>
+                        R$ 74,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>Niguiri</h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="origem/niguiri-salmao.jpg" alt="Imagem da comida Niguiri salmão" loading="lazy">
+                    <h3>
+                        Niguiri Salmão
+                    </h3>
+                    <p>
+                        4 Unidades de Lamina de Salmão sobre Shari (Arroz Temperado)
+                    </p>
+                    <strong>
+                        R$ 26,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="origem/niguiri-salmao-semi-grelhado.png"
+                        alt="Imagem da comida Niguiri salmão semi grelhado" loading="lazy">
+                    <h3>
+                        Niguiri Salmão Semi Grelhado
+                    </h3>
+                    <p>
+                        4 Unidadedes de Salmão Flambado sobre Shari (Arroz Temperado)
+                    </p>
+                    <strong>
+                        27,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="origem/niguiri-kani.png" alt=" Imagem da comida NIguiri Kani" loading="lazy">
+                    <h3>
+                        Niguiri de Kani
+                    </h3>
+                    <p>
+                        4 Unidades de Kani sobre Shari (Arroz Temperado)
+                    </p>
+                    <strong>
+                        R$ 19,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Sashimi
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="origem/sashimi-salmao.png" alt="Imagem da comida Sashimi grelhado" loading="lazy">
+                    <h3>
+                        Sashimi Salmão
+                    </h3>
+                    <p>
+                        6 Cortes de Salmão
+                    </p>
+                    <strong>
+                        R$ 31,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="origem/sashimi-salmao-grelhado.png" alt="Imagem da comida Sashimi Salmão Grelhado"
+                        loading="lazy">
+                    <h3>
+                        Sashimi Salmão Grelhado
+                    </h3>
+                    <p>
+                        6 COrtes de Salmão Grelhado
+                    </p>
+                    <strong>
+                        R$ 33,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+        </section>
+        <section id="hot-fritos" class="hot-fritos">
+            <h2 class="titulo">&#x1F525; Hot / Fritos</h2>
+            <h4>
+                Hot Roll Frito
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/hot-filadelfia.png" alt="Imagem da comida hot filadélfia" loading="lazy">
+                    <h3>
+                        Hot Filadélfia
+                    </h3>
+                    <p>
+                        Salmão, Cebolinha e Cream Cheese empanado na farinha Panko
+                    </p>
+                    <strong>
+                        R$ 38,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-camarao.png" alt="Imagem da comida hot camarão" loading="lazy">
+                    <h3>
+                        Hot Camarão
+                    </h3>
+                    <p>
+                        Camarão, Cebolinha e Cream Cheese empando na farinha Panko
+                    </p>
+                    <strong>
+                        R$ 38,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-kani.png" alt="Imagem da comida hot kani" loading="lazy">
+                    <h3>
+                        Hot Kani
+                    </h3>
+                    <p>
+                        Kani, Cebolinha e Cream Cheese empanado na farinha Panko
+                    </p>
+                    <strong>
+                        R$ 33,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-sakebi.png" alt="Imagem da comida hot sakebi" loading="lazy">
+                    <h3>
+                        Hot Sakebi
+                    </h3>
+                    <p>
+                        Salmão e Camarão, cebolinha e Cream Cheese empanado na farinha Panko
+                    </p>
+                    <strong>
+                        R$ 38,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-lyoto.png" alt="Imagem da comida hot lyoto" loading="lazy">
+                    <h3>
+                        Hot Lyoto
+                    </h3>
+                    <p>
+                        salmão, Camarão, Kani, Cebolinha e Cream Cheese empanado na farinha Panko
+                    </p>
+                    <strong>
+                        38,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-camarao-kani.png" alt="Imagem da comida hot camarão kani" loading="lazy">
+                    <h3>
+                        Hot Camarão Kani
+                    </h3>
+                    <p>
+                        Camarão e Kani, Cebolinha e Cream Cheese empanado na farinha Panko
+                    </p>
+                    <strong>
+                        R$ 37,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-salmao-kani.png" alt="Imagem da comida hot salmão kani" loading="lazy">
+                    <h3>
+                        Hot Salmão Kani
+                    </h3>
+                    <p>
+                        Salmão, Kani, Cebolinha e Cream Cheese empanado na farinha Panko
+                    </p>
+                    <strong>
+                        R$ 37,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Hot Temaki
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/hot-temaki-filadelfia.png" alt="Imagem da comida hot temaki filadélfia"
+                        loading="lazy">
+                    <h3>
+                        Hot Temaki Filadélfia
+                    </h3>
+                    <p>
+                        Salmão, Cebolinha, Cream Cheese empanado e frito
+                    </p>
+                    <strong>
+                        R$ 41,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-temaki-camarao.png" alt="Imagem da comida Hot temaki camarão" loading="lazy">
+                    <h3>
+                        Hot Temaki Camarão
+                    </h3>
+                    <p>
+                        Camarão, Cebolinha, Cream Cheese empanado e Frito
+                    </p>
+                    <strong>
+                        R$ 41,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-temaki-kani.png" alt="Imagem da comida hot temaki kani" loading="lazy">
+                    <h3>
+                        Hot Temaki Kani
+                    </h3>
+                    <p>
+                        Kani, Cebolinha, Cream Cheese empanado e Frito
+                    </p>
+                    <strong>
+                        R$ 37,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-temaki-salmao-kani.png" alt="Imagem da comida hot salmão kani" loading="lazy">
+                    <h3>
+                        Hot Temaki Salmão Kani
+                    </h3>
+                    <p>
+                        Salmão, Kani, Cream Cheese e Cebolinha, emapanado e Frito
+                    </p>
+                    <strong>
+                        R$ 40,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-temaki-lyoto.png" alt="Imagem da comida hot temaki lyoto" loading="lazy">
+                    <h3>
+                        Hot Temaki Lyoto
+                    </h3>
+                    <p>
+                        Salmão, Camarão, Kani, Cebolinha e Cream Cheese empanado e Frito
+                    </p>
+                    <strong>
+                        R$ 41,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-temaki-camarao-crocante.png" alt="Imagem da comida Hot temaki camarão crocante"
+                        loading="lazy">
+                    <h3>
+                        Hot Temaki Camarão Crocante
+                    </h3>
+                    <p>
+                        Temaki com Camarão empanado e Cream Cheese, finalizado com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-temaki-camarao-crocante2.png" alt="Imagem da comida Hot temaki camarão crocante"
+                        loading="lazy">
+                    <h3>
+                        Hot Temaki Camarão Crocante
+                    </h3>
+                    <p>
+                        Temaki empanado com Camarão empanado com Cream Cheese e Cebolinha
+                    </p>
+                    <strong>
+                        R$ 42,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hot-temaki-sakebi.png" alt="Imagem da comida Hot temaki Sakebi" loading="lazy">
+                    <h3>
+                        Hot Temaki Sakebi
+                    </h3>
+                    <p>
+                        Salmão, Camarão, Cebolinha e Cream Cheese empanado e Frito
+                    </p>
+                    <strong>
+                        R$ 41,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Hot Harumaki
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/harumaki-temaki-camarao.png" alt="Imagem da comida harumaki temaki camarão"
+                        loading="lazy">
+                    <h3>
+                        Harumaki Temaki Camarão
+                    </h3>
+                    <p>
+                        Temaki enrolado e Frito na massa Harumaki, Recheado com Arroz, Camarão e Cream Cheese
+                    </p>
+                    <strong>
+                        R$ 42,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/harumaki-temaki-filadelfia.png" alt="Imagem da comida Harumaki temaki filadélfia"
+                        loading="lazy">
+                    <h3>
+                        Harumaki Temaki Filadélfia
+                    </h3>
+                    <p>
+                        Temaki enrolado e Frito na massa Harumaki, Recheado com Arroz, Salmão e Crem Cheese
+                    </p>
+                    <strong>
+                        R$ 42,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/harumaki-temaki-sakebi.png" alt="Imagem da comida  Harumaki Temaki Sakebi"
+                        loading="lazy">
+                    <h3>
+                        Harumaki Temaki Sakebi
+                    </h3>
+                    <p>
+                        Temaki enrolado e Frito na massa Harumaki, Recheado com Arroz, Ssalmão, Camarão e Cream Cheese
+                    </p>
+                    <strong>
+                        R$ 43,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/haru-hot.png" alt="Imagem da comida Haru-Hot" loading="lazy">
+                    <h3>
+                        Haru-Hot
+                    </h3>
+                    <p>
+                        10 Unidades de Massa Crocante Recheada com Arroz, Salmão, Kani, Cebolinha e Cream Cheese
+                    </p>
+                    <strong>
+                        R$ 41,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/haru-hot-camarao.png" alt="Imagem da comida Haru-Hot Camarão" loading="lazy">
+                    <h3>
+                        Haru-Hot Camarão
+                    </h3>
+                    <p>
+                        10 Unidades de Massa crocante Recheada com Arroz, Camarão, Kani, Cebolinha e Cream Cheese
+                    </p>
+                    <strong>
+                        R$ 41,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/harumaki-rolinho-primavera-salmao.png"
+                        alt="Imagem da comida Harumaki Rolinho Primavera Salmão" loading="lazy">
+                    <h3>
+                        Harumaki Rolinho Primavera Salmão
+                    </h3>
+                    <p>
+                        2 Unidades de Rolinho feitos com massa Harumaki recheado com Camarão, Cream Cheese e Cebolinha
+                    </p>
+                    <strong>
+                        R$ 27,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/harumaki-rolinho-primavera-camarao.png"
+                        alt="Imagem da comida  Harumaki Rolinho Primavera Camarão" loading="lazy">
+                    <h3>
+                        Harumaki Rolinho Primavera Camarão
+                    </h3>
+                    <p>
+                        2 Unidades de Rolinho feitos com Massa Harumaki recheado com Camarão, Cream Cheese e Cebolinha
+                    </p>
+                    <strong>
+                        R$ 27,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                &#x1F32F; Temakis
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/temaki-filadelfia.png" alt="Imagem da comida Temaki filadélfia" loading="lazy">
+                    <h3>
+                        Temaki Filadélfia
+                    </h3>
+                    <p>
+                        Salmão, Cream Cheese, finalzado com Cebolinah e Gergelim
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/temaki-camarao.png" alt="Imagem da comida Temaki Camarão" loading="lazy">
+                    <h3>
+                        Temaki Camarão
+                    </h3>
+                    <p>
+                        camarão, Cream Cheese, finalizado com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/temaki-kani.png" alt="Imagem da comida Temaki Kani" loading="lazy">
+                    <h3>
+                        Temaki Kani
+                    </h3>
+                    <p>
+                        Kani, Cream Cheese, finalizado com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 33,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/temaki-sakebi.png" alt="Imagem da comida Temaki sakebi" loading="lazy">
+                    <h3>
+                        Temaki Sakebi
+                    </h3>
+                    <p>
+                        Salmão, Camarão e Cream Cheese, finalizado com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/temaki-lyoto.png" alt="Imagem da comida temaki lyoto" loading="lazy">
+                    <h3>
+                        Temaki Lyoto
+                    </h3>
+                    <p>
+                        Salmão, Camarão, kani e Cream Cheese, finalizado com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/temaki-salmao-kani.png" alt="Imagem de um temaki salmão kani" loading="lazy">
+                    <h3>
+                        Temaki Salmão Kani
+                    </h3>
+                    <p>
+                        Salmão, Kani, Cream Cheese e Cebolinha
+                    </p>
+                    <strong>
+                        R$ 38,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/temaki-camarao-kani.png" alt="Imagem da comida Temaki camarão kani" loading="lazy">
+                    <h3>
+                        Temaki Camarão Kani
+                    </h3>
+                    <p>
+                        Camarão, Kani, Cream Cheese e Cebolinha
+                    </p>
+                    <strong>
+                        R$ 38,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/temaki-camarao-crocante.png" alt="Imagem da comida Temaki Camarão Crocante"
+                        loading="lazy">
+                    <h3>
+                        Temaki Camarão Crocante
+                    </h3>
+                    <p>
+                        Temaki com Camarão empanado e Cream Cheese, finalizado com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 39,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+        </section>
+        <section id="pokes" class="pokes">
+            <h2 class="titulo">&#x1F957; Pokes</h2>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/poke-salmao.png" alt="Imagem da comida poke salmão" loading="lazy">
+                    <h3>
+                        Poke Salmão
+                    </h3>
+                    <p>
+                        Arroz, Salmão Fresco, Manga, Tomate, Sunomono, Alga Nori em Tiras, Cream Cheese, Farofinha de
+                        Harumaki, Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 48,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/poke-salmao-grelhado.png" alt="Imagem da comida poke salmão grelhado" loading="lazy">
+                    <h3>
+                        Poke Salmão Grelhado
+                    </h3>
+                    <p>
+                        Arroz, Salmão Grelhado, Manga, Tomate, Sunomono, Alga Nori em Tiras, Cream Cheese e Gergelim
+                    </p>
+                    <strong>
+                        R$ 50,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/poke-camarao-kani.png" alt="Imagem da comida Poke Camarão e Kani" loading="lazy">
+                    <h3>
+                        Poke Camarão e Kani
+                    </h3>
+                    <p>
+                        Arroz, Camarão, Kani, Manga, tomate, Sunomono, Alga Nori em Tiras, Cream Cheese, Farofinha de
+                        Harumaki, Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 50,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/poke-frango-empanado.png" alt="Imagem da comida Poke Frango Empanado" loading="lazy">
+                    <h3>
+                        Poke Frango Empanado
+                    </h3>
+                    <p>
+                        Arroz, Frango Empanado, Manga, Tomate, Alface Americana, Cream Cheese, Croutons, Cebolinha e
+                        Gergelim
+                    </p>
+                    <strong>
+                        R$ 50,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+        </section>
+        <section id="burguers" class="burguers">
+            <h2 class="titulo">
+                &#x1F354; Burguers
+            </h2>
+            <h4>
+                Hambúrguer
+            </h4>
+            <ul class="menu-grid">
+
+                <li class="reveal">
+                    <img src="img/mega-hawk.png" alt="Imagem da comida Mega Hawk" loading="lazy">
+                    <h3>
+                        Mega Hawk
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino, Queijo Mussarela, Calabresa, Bacon em fatia, Alface, Tomate, Cebola
+                        Caramelizada tudo no delicioso Pão Australiano
+                    </p>
+                    <strong>
+                        R$ 35,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/iron-hawk.png" alt="Imagem da comida iron hawk" loading="lazy">
+                    <h3>
+                        Iron Hawk
+                    </h3>
+                    <p>
+                        Pão Australiano, 150 gramas de Blend Bovino, Bacon, Cheddar e Maionese de Mel com Mostarda
+                    </p>
+                    <strong>
+                        R$ 32,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/tomahawk.png" alt="Imagem da comida Tomahawk" loading="lazy">
+                    <h3>
+                        Tomahawk
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino, Cheddar, Farofa de Bacon frito, Pickles de Pepino, Alface Americano
+                        e Barbecue de cupuaçu no Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 29,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/rustic-hawk.png" alt="Imagem da comida Rustic Hawk" loading="lazy">
+                    <h3>
+                        Rustic Hawk
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino, Mussarela, Calabresa e Ovo no delicioso Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 28,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hawk-bacon.png" alt="Imagem da comida Hawk Bacon" loading="lazy">
+                    <h3>
+                        Hawk Bacon
+                    </h3>
+                    <p>
+                        150 gramas de suculenta Carne Bovina combinada com Queijo Cheddar, Bacon crocante, fatias
+                        frescas de Tomate, tudo no irrestível Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 28,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/hawk-burguer.png" alt="Imagem da comida Hawk Burguer" loading="lazy">
+                    <h3>
+                        Hawk Burguer
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino e Cheddar no Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 23,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/burguer-tradicional.png" alt="Imagem da comida hamburguer tradicional" loading="lazy">
+                    <h3>
+                        Tradicional
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino e Cheddar no Pão Brioche
+                    </p>
+                    <strong>
+                        R4 22,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/double-hawk.png" alt="Imagem da comida Double Hawk" loading="lazy">
+                    <h3>
+                        Double Hawk
+                    </h3>
+                    <p>
+                        2 Blends de 100 gramas, Farora de BAcon, Cheddar no Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 32,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Combos Burguer
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/combo-mega-hawk.png" alt="Imagem do combo Mega Hawk + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Mega Hawk + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        150 gramas Blend Bovino, Queijo Mussarela, Calabresa, Bacon em fatia, Alface, Tomate, Cebola
+                        caramelizada tudo no delicioso Pão Australiano
+                    </p>
+                    <strong>
+                        R$ 50,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-iron-hawk.png" alt="Imagem do combo Iron Hawk + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Iron Hawk + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino, Queijo Mussarelo, Calabresa, Bacon em fatia, Alface, Tomate, Cebola
+                        caramelizada tudo no delicioso Pão Australiano
+                    </p>
+                    <strong>
+                        R$ 47,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-tomahawk.png" alt="Imagem do combo Tomahawk + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Tomahawk + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino, Cheddar, farofa de Bacon Frito, Pickles de Pepino, Alface Americano
+                        e Barbecue de cupuaçu no Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 44,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-rustic.png" alt="Imagem do combo Rustic Hawk + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Rustic Hawk + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino, Mussarela, Calabresa e Ovo no delicioso Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 43,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-hawk-bacon.png" alt="Imagem do combo Hawk Bacon + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Hawk Bacon + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        150 gramas de suculenta Carne Bovina combinada com Queijo Cheddar, Bacon crocante, Fatias
+                        frescas de Tomate, tudo no irrestível Pão Brioche
+                    </p>
+                    <strong>
+                        R4 43,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-hawk-burguer.png" alt="Imagem do combo Hawk Burguer + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Hawk Burguer + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino, Mussarela fatiada e Pickles de pepino no Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 38,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-tradicional.png" alt="Imagem do combo Tradicional + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Tradicional + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        150 gramas de Blend Bovino e Cheddar no Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 37,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/combo-double-hawk.png" alt="Imagem do combo Double Hawk + Batata + Refrigerante"
+                        loading="lazy">
+                    <h3>
+                        Double Hawk + Batata + Refrigerante
+                    </h3>
+                    <p>
+                        2 Blends de 100 gramas, Farofa de bacon, Cheddar no Pão Brioche
+                    </p>
+                    <strong>
+                        R$ 47,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Sushiburguer
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/sushiburguer-camarao.png" alt="Imagem da comida Sushiburguer Camarão" loading="lazy">
+                    <h3>
+                        Sushiburguer Camarão
+                    </h3>
+                    <p>
+                        Sushi em formato de Hambúrguer recheado com Camarão, Sunomono e Cream Cheese, finalizado com
+                        Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 42,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/sushiburguer-salmao.png" alt="Imagem da comida Sushiburguer Salmão" loading="lazy">
+                    <h3>
+                        Sushiburguer Salmão
+                    </h3>
+                    <p>
+                        Sushi em formato de Hambúrguer recheado com Salmão fresco, Sunomono e Cream Cheese, finalizado
+                        com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 42,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/sushiburguer-salmão-grelhado.png" alt="Imagem da comida Sushiburguer Salmão Grelhado"
+                        loading="lazy">
+                    <h3>
+                        Sushiburguer Salmão Grelhado
+                    </h3>
+                    <p>
+                        Sushi em formato de Hambúrguer recheado com Salmão grelhado, Sunomono e Cream Cheese, finalizado
+                        com Cebolinha e Gergelim
+                    </p>
+                    <strong>
+                        R$ 43,99
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+        </section>
+        <section id="bebidas" class="bebidas">
+            <h2 class="titulo">
+                &#X1F37A; Bebidas
+            </h2>
+            <h4>
+                Sem Álcool
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/agua.png" alt="Imagem de uma garrafa de água" loading="lazy">
+                    <h3>
+                        Água
+                    </h3>
+                    <p>
+                        500 Ml
+                    </p>
+                    <strong>
+                        R$ 5,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/agua-gas.png" alt="Imagem de uma garrafa de água com gás" loading="lazy">
+                    <h3>
+                        Água com Gás
+                    </h3>
+                    <p>
+                        500 Ml
+                    </p>
+                    <strong>
+                        R$ 6,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="" alt="" loading="lazy">
+                    <h3>
+                        Flocos de Neve
+                    </h3>
+                    <p>
+                        Banana, Leite Condensado, Leite de Coco, Creme de Leite e Gelo decorado com Chantilly.
+                    </p>
+                    <strong>
+                        R$ 32,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/red-lemon.png" alt="Imagem da bebida red lemon" loading="lazy">
+                    <h3>
+                        Red Lemon
+                    </h3>
+                    <p>
+                        Suco de Limão, Granadine, Soda e Gelo decorado com rodela de Limão.
+                    </p>
+                    <strong>
+                        R$ 24,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/alegria-kids.png" alt="Imagem da bebida alegria kids" loading="lazy">
+                    <h3>
+                        Alegria Kids
+                    </h3>
+                    <p>
+                        Banana, Creme de Leite, Leite Condensado e Gelo decorado com Chantilly e Confeito Estrelinha
+                    </p>
+                    <strong>
+                        R$ 25,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Sucos
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/suco-acerola.png" alt="Imagem do suco de acerola" loading="lazy">
+                    <h3>
+                        Suco de Acerola
+                    </h3>
+                    <p>
+                        300 Ml
+                    </p>
+                    <strong>
+                        R$ 9,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/suco-maracuja.png" alt="Imagem da bebida do suco de maracujá" loading="lazy">
+                    <h3>
+                        Suco de Maracujá
+                    </h3>
+                    <p>
+                        300 Ml
+                    </p>
+                    <strong>
+                        R$ 9,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/suco-goiaba.png" alt="Imagem da bebida do suco de goiaba" loading="lazy">
+                    <h3>
+                        Suco de Goiaba
+                    </h3>
+                    <p>
+                        300 Ml
+                    </p>
+                    <strong>
+                        R$ 9,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/suco-abacaxi.png" alt="Imagem da bebida suco de abacaxi" loading="lazy">
+                    <h3>
+                        Suco de Abacaxi
+                    </h3>
+                    <p>
+                        300 Ml
+                    </p>
+                    <strong>
+                        R$ 9,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/suco-abacaxi-hortela.png" alt="Imagem da bebida suco de abacaxi com hortelã"
+                        loading="lazy">
+                    <h3>
+                        Suco de Abacaxi com Hortelã
+                    </h3>
+                    <p>
+                        300 Ml
+                    </p>
+                    <strong>
+                        R$ 10,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Sodas
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/coca-cola.png" alt="Imagem da bebida coca cola" loading="lazy">
+                    <h3>
+                        Coca Cola
+                    </h3>
+                    <p>
+                        350 Ml
+                    </p>
+                    <strong>
+                        R$ 7,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/coca-zero.png" alt="Imagem da bebida coca cola zero" loading="lazy">
+                    <h3>
+                        Coca Zero
+                    </h3>
+                    <p>
+                        350 Ml
+                    </p>
+                    <strong>
+                        R$ 7,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/guanara.png" alt="Imagem da bebida guanará" loading="lazy">
+                    <h3>
+                        Guaraná
+                    </h3>
+                    <p>
+                        350 Ml
+                    </p>
+                    <strong>
+                        R$ 7,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/guanara-zero.png" alt="Imagem da bebida guanará zero" loading="lazy">
+                    <h3>
+                        Guaraná Zero
+                    </h3>
+                    <p>
+                        350 Ml
+                    </p>
+                    <strong>
+                        R$ 7,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Cervejas
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/corona.png" alt="Imagem da cerveja corona" loading="lazy">
+                    <h3>
+                        Cerveja Corona
+                    </h3>
+                    <strong>
+                        R$ 12,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/cerveja-stella.png" alt="Imagem da cerveja stella" loading="lazy">
+                    <h3>
+                        Cerveja Stella
+                    </h3>
+                    <strong>
+                        R$ 12,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+            <h4>
+                Drinks
+            </h4>
+            <ul class="menu-grid">
+                <li class="reveal">
+                    <img src="img/coquetel-limao.png" alt="Imagem da bebida coquetel de limão" loading="lazy">
+                    <h3>
+                        Coquetel de Limão
+                    </h3>
+                    <p>
+                        Suco de Limão, Vodka, Creme de Leite, Leite Condensado e Gelo.
+                    </p>
+                    <strong>
+                        R$ 26,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/coquetel-morango.png" alt="Imagem da bebida coquetel de morango" loading="lazy">
+                    <h3>
+                        Coquetel de Morango
+                    </h3>
+                    <p>
+                        Suco de Morango, Vodka, Creme de Leite, Leite Condensado e Gelo.
+                    </p>
+                    <strong>
+                        R$ 30,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/caipijera.png" alt="Imagem da bebida Caipijera" loading="lazy">
+                    <h3>
+                        Caipijera
+                    </h3>
+                    <p>
+                        Limão em Cubos, Vodka, Açucar, Cerveja Corona e Gelo.
+                    </p>
+                    <strong>
+                        R$ 18,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/caipirinha.png" alt="Imagem da bebida Caipirinha" loading="lazy">
+                    <h3>
+                        Caipirinha
+                    </h3>
+                    <p>
+                        Limão em Cubos, Açucar, Cachaça 51 e Gelo.
+                    </p>
+                    <strong>
+                        R$ 11,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/tropical-sunset.png" alt="Imagem da bebida Tropical Sunset" loading="lazy">
+                    <h3>
+                        Tropical Sunset
+                    </h3>
+                    <p>
+                        Rum, Suco de Laranja, Suco de Abacaxi, Xarope de Granadine e Gelo decorado com Cereja.
+                    </p>
+                    <strong>
+                        R$ 26,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/coconut-blue.png" alt="Imagem da bebida Coconut Blue" loading="lazy">
+                    <h3>
+                        Coconut Blue
+                    </h3>
+                    <p>
+                        Abacaxi, Leite de Coco, Creme de Leite, Leite Condensado, Curaçau Blue e Gelo.
+                    </p>
+                    <strong>
+                        R$ 28,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+                <li class="reveal">
+                    <img src="img/tropical-gin.png" alt="Imagem da bebida Tropical Gin" loading="lazy">
+                    <h3>
+                        Tropical Gin
+                    </h3>
+                    <p>
+                        Gin, Energético Tropical e Gelo decorado com Rodela de Laranja.
+                    </p>
+                    <strong>
+                        R$ 26,00
+                    </strong>
+                    <button class="btn-pedir">Peça agora</button>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <p id="no-results" style="display:none; text-align:center;">
+    Nenhum item encontrado 😕
+    </p>
+
+    <!-- BOTÃO CARRINHO -->
+<div class="cart-button" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- CARRINHO -->
+<aside class="cart" id="cart">
+
+    <div class="cart-header">
+        <h2>Seu Pedido</h2>
+
+        <button
+            type="button"
+            class="cart-close"
+            onclick="toggleCart()"
+            aria-label="Fechar pedido">
+            &times;
+        </button>
+    </div>
+
+    <ul id="cart-items"></ul>
+
+    <div class="cart-total">
+        Total: <strong id="cart-total">R$ 0,00</strong>
+    </div>
+
+    <button class="btn-finalizar" onclick="finalizarPedido()">
+        Finalizar Pedido
+    </button>
+
+    <button
+        type="button"
+        class="btn-cancelar"
+        onclick="cancelOrder()">
+        Cancelar pedido
+    </button>
+
+</aside>
+<!-- MODAL CHECKOUT -->
+<div class="checkout-modal" id="checkout-modal">
+
+    <div class="checkout-content">
+
+        <div class="checkout-header">
+            <h2>Finalizar Pedido</h2>
+
+            <button type="button"
+                onclick="fecharCheckout()"
+                class="checkout-close">
+                &times;
+            </button>
+        </div>
+
+        <form id="checkout-form">
+
+            <h3>Seus dados</h3>
+
+            <label for="cliente-nome">Nome completo</label>
+            <input
+                type="text"
+                id="cliente-nome"
+                placeholder="Digite seu nome"
+                required>
+
+            <label for="cliente-telefone">Telefone / WhatsApp</label>
+            <input
+                type="tel"
+                id="cliente-telefone"
+                placeholder="(93) 99999-9999"
+                required>
+
+            <h3>Modalidade de atendimento</h3>
+
+            <label for="modalidade">Como deseja receber seu pedido?</label>
+
+            <select id="modalidade" required onchange="alterarModalidade()">
+                <option value="">Selecione</option>
+                <option value="Entrega">Entrega</option>
+                <option value="Retirada">Retirada no restaurante</option>
+                <option value="Mesa">Consumo no restaurante (Mesa)</option>
+            </select>
+
+            <!-- TEMPO ESTIMADO -->
+<div id="tempo-estimado" class="tempo-estimado" style="display:none;">
+
+    <span>⏱️ Tempo estimado:</span>
+    <strong id="tempo-estimado-valor"></strong>
+
+    <small>
+        O tempo pode variar conforme a demanda do restaurante.
+    </small>
+
+</div>
+
+            <!-- ENDEREÇO DE ENTREGA -->
+            <div id="campo-endereco" style="display:none;">
+
+                <h3>Endereço de entrega</h3>
+
+                <label for="cliente-endereco">Rua / Avenida</label>
+                <input
+                    type="text"
+                    id="cliente-endereco"
+                    placeholder="Nome da rua">
+
+                <label for="cliente-numero">Número</label>
+                <input
+                    type="text"
+                    id="cliente-numero"
+                    placeholder="Número da residência">
+
+                <label for="cliente-bairro">Bairro</label>
+                <input
+                    type="text"
+                    id="cliente-bairro"
+                    placeholder="Seu bairro">
+
+                <label for="cliente-complemento">Complemento / Referência</label>
+                <input
+                    type="text"
+                    id="cliente-complemento"
+                    placeholder="Casa, apartamento, ponto de referência">
+
+            </div>
+
+            <!-- NÚMERO DA MESA -->
+            <div id="campo-mesa" style="display:none;">
+
+                <h3>Identificação da mesa</h3>
+
+                <label for="numero-mesa">Número da mesa</label>
+                <input
+                    type="text"
+                    id="numero-mesa"
+                    placeholder="Ex.: Mesa 05">
+
+            </div>
+
+            <h3>Forma de pagamento</h3>
+
+            <label for="pagamento">Como deseja pagar?</label>
+
+            <select id="pagamento" required onchange="alterarPagamento()">
+                <option value="">Selecione</option>
+                <option value="PIX">PIX</option>
+                <option value="Dinheiro">Dinheiro</option>
+                <option value="Cartão de crédito">Cartão de crédito</option>
+                <option value="Cartão de débito">Cartão de débito</option>
+            </select>
+
+            <div id="campo-troco" style="display:none;">
+
+                <label for="valor-troco">Troco para quanto?</label>
+
+                <input
+                    type="number"
+                    id="valor-troco"
+                    min="0"
+                    step="0.01"
+                    placeholder="Ex.: 100,00">
+
+            </div>
+
+            <label for="observacao-pedido">Observações do pedido</label>
+
+            <textarea
+                id="observacao-pedido"
+                rows="3"
+                placeholder="Alguma observação adicional?"></textarea>
+
+            <div class="checkout-resumo">
+
+                <h3>Resumo do pedido</h3>
+
+                <div id="checkout-itens"></div>
+
+                <p>
+                    Total:
+                    <strong id="checkout-total">R$ 0,00</strong>
+                </p>
+
+            </div>
+
+            <button type="submit" class="btn-whatsapp">
+                Confirmar pedido pelo WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+    <!-- MODAL PRODUTO -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">×</span>
+            <img id="modal-img">
+            <h3 id="modal-title"></h3>
+            <p id="modal-desc"></p>
+            <strong id="modal-price"></strong>
+
+            <div class="quantidade">
+                <button onclick="changeQty(-1)">-</button>
+                <span id="qty">1</span>
+                <button onclick="changeQty(1)">+</button>
+            </div>
+
+            <button class="btn-add" onclick="addToCart()">Adicionar ao pedido</button>
+        </div>
+    </div>
+    <script src="cardapio.js" ></script>
+</body>

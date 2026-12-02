@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Karate";
+    src: url(fontes/Karate.ttf);
+    font-weight: 500;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #bd0000;
+    --secundaria: #bfc0d1;
+    --dark: #1a1a1a;
+    --gray: #50565b;
+    --light: #f8f9fa;
+    --radius: 16px;
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    --botoes: #bd0000;
+    
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6em;
+    color: #333;
+}
+
+main p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+header {
+    display: flex;
+    position: fixed;
+    inset: 0 0 auto 0;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    background: #fff;
+    box-shadow: var(--shadow);
+    z-index: 99;
+    background-image: linear-gradient(to right, #75020f, #950217 60%);
+}
+
+header .logo {
+    font-size: 3vw;
+    font-weight: 500;
+    font-family: "Karate";
+    color: #e8d8c4;
+}
+
+header nav {
+    display: flex;
+    gap: 30px;
+}
+
+header nav a {
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.947);
+}
+
+header nav a:hover {
+    color: var(--secundaria);
+}
+
+header .btn {
+    background: #f5efe6f9;
+    color: #8B0000;
+}
+
+.hero-wrapper {
+    background-image: linear-gradient(135deg, #fff9f5, white);
+    padding-top: 80px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 3.5vw;
+    line-height: 1.1em;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 18px;
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+.hero img {
+    display: block;
+    max-width: 100%;
+    border-radius: var(--radius);
+    box-shadow: 0 20px 60px rgba(255, 107, 53, 0.3);
+    height: 28em;
+    width: 43.75em;
+    margin: auto;
+    background-size: cover;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.hero-buttons .whats {
+    height: 26px;
+    width: 32px;
+    display: flex;
+    float: left;
+    padding-right: 10px;
+    padding-top: 3.2px;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 40px;
+}
+
+.hero-stats li {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-stats span {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.hero-stats strong {
+    font-size: 28px;
+    color: var(--primary);
+}
+
+.especiais {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.especiais h2 {
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6vw;
+}
+
+.especiais p {
+    color: var(--gray);
+    margin-bottom: 50px;
+}
+
+.especiais .fav {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 1.2vw;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-grid h3 {
+    padding: 20px 20px 10px;
+    font-size: 20px;
+}
+
+.menu-grid p {
+    padding: 0 20px;
+    font-size: 14px;
+    color: var(--gray);
+}
+
+
+.menu-grid li {
+    position: relative;
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+
+.menu-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-grid strong {
+    display: block;
+    padding: 15px 20px 0;
+    font-size: 21px;
+    color: var(--primary);
+}
+
+.menu-grid .btn {
+    display: block;
+    margin: 15px 20px 20px;
+    text-align: center;
+    padding: 10px;
+    background-color: var(--botoes);
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 5px 12px;
+    color: #fff;
+    background: var(--primary);
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600px;
+}
+
+.sobre {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 10px;
+    padding: 80px 15%;
+    background: var(--light);
+}
+
+.sobre img {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.sobre h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.sobre article {
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+.sobre ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .whats {
+    height: 22px;
+    width: 30px;
+    display: flex;
+    float: left;
+    padding-right: 10px;
+    padding-top: 3.2px;
+}
+
+.cta {
+    padding: 80px 5%;
+    text-align: center;
+    background-image: linear-gradient(to right, #75020f, #950217 60%);
+}
+
+.cta h2 {
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.cta p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.cta-insta {
+    display: flex;
+    align-items: center;
+    height: 15px;
+    width: 20px;
+    gap: 5px;
+    float: left;
+    padding-right: 10px;
+    padding-top: 3.2px;
+}
+
+.cta .whats {
+    height: 22px;
+    width: 30px;
+    display: flex;
+    float: left;
+    padding-right: 10px;
+    padding-top: 3.2px;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 60px 5% 20px;
+    background: var(--dark);
+    color: #fff;
+}
+
+footer h4 {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+footer .hr{
+    display: flex;
+    gap: 5px;
+}
+
+footer .copy {
+    grid-column: 1/-1;
+    text-align: center;
+    font-size: 12px;
+    color: #ffffff7a;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+ul {
+    list-style: none;
+}
+
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    padding: 12px 24px;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    filter: brightness(0.9);
+    transform: translateY(-2px);
+    /* Faz com que o botão se meche para cima quando o ponteiro do mouse passar por cima */
+
+}
+
+.btn-outline {
+    /* Botão do whatsApp */
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--primary);
+    color: #fff;
+}
+
+.btn-light {
+    /* Botão pedir pelo whatsApp */
+    background-color: #fff;
+    color: var(--primary);
+}
