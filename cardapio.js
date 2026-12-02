@@ -1,3 +1,9 @@
+const testeEmojis =
+    "\u{1F363} \u{1F3EA} \u{23F0} \u{1F4B3}";
+
+console.log(testeEmojis);
+
+
 console.log("JS CARREGOU");
 let cart = [];
 let currentItem = {};
@@ -502,37 +508,40 @@ const tempoEstimado = temposEstimados[modalidade];
         ? "Restaurante aberto. Pedido enviado durante o expediente."
         : "RESTAURANTE FECHADO. Pedido recebido fora do expediente. Aguardar retorno da equipe na próxima abertura.";
 
-    const mensagem =
-`🍣 *NOVO PEDIDO - MERAKI SUSHI*
-🏪 *FUNCIONAMENTO*
-${avisoFuncionamento}
-📦 *MODALIDADE*
-${modalidade}
-${dadosAtendimento}
+   
 
-⏱️ *TEMPO ESTIMADO*
+const mensagem =
+`\u{1F363} NOVO PEDIDO - MERAKI SUSHI
+
+\u{1F3EA} FUNCIONAMENTO
+${avisoFuncionamento}
+
+\u{1F4E6} MODALIDADE
+${modalidade}
+
+\u{23F0} TEMPO ESTIMADO
 ${tempoEstimado}
 
-👤 *DADOS DO CLIENTE*
+DADOS DO CLIENTE
 Nome: ${nome}
 Telefone: ${telefone}
 
-📦 *MODALIDADE*
-${modalidade}
-${dadosAtendimento}
-
-🛒 *PRODUTOS*
+PRODUTOS
 ${listaProdutos}
-💰 *TOTAL: R$ ${total.toFixed(2).replace(".", ",")}*
 
-💳 *PAGAMENTO*
-${pagamento}${dadosTroco}
+TOTAL: R$ ${total.toFixed(2).replace(".", ",")}
 
-📝 *OBSERVAÇÕES*
+PAGAMENTO
+${pagamento}
+
+OBSERVACOES
 ${observacao || "Nenhuma"}
 
-Aguardo a confirmação do pedido!`;
+Aguardo a confirmacao do pedido!`;
 
+
+console.log("MENSAGEM ANTES DO WHATSAPP:");
+console.log(mensagem);
 
     const numero = WHATSAPP_RESTAURANTE.replace(/\D/g, "");
 
@@ -541,11 +550,10 @@ Aguardo a confirmação do pedido!`;
         return;
     }
 
-    const url =
-        `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+   const url =
+    `https://web.whatsapp.com/send?phone=${numero}&text=${encodeURIComponent(mensagem)}`;
 
-    window.open(url, "_blank");
-
+window.open(url, "_blank");
 });
 
 
