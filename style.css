@@ -385,3 +385,307 @@ ul {
     background-color: #fff;
     color: var(--primary);
 }
+
+
+/* =====================================
+   RESPONSIVIDADE - PÁGINA INICIAL
+===================================== */
+
+/* Evita rolagem horizontal */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Imagens adaptáveis */
+img {
+    max-width: 100%;
+}
+
+/* Cabeçalho */
+header {
+    gap: 20px;
+}
+
+header .logo {
+    font-size: clamp(24px, 2.5vw, 38px);
+    white-space: nowrap;
+}
+
+header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+header nav a {
+    font-size: 15px;
+}
+
+/* Seção principal */
+.hero {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 35px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 3.5vw, 48px);
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.hero-stats {
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.hero-stats strong {
+    font-size: clamp(20px, 2vw, 28px);
+}
+
+/* Pratos especiais */
+.especiais h2 {
+    font-size: clamp(28px, 2.6vw, 38px);
+}
+
+.especiais .fav {
+    font-size: 16px;
+}
+
+.menu-grid {
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 260px), 1fr)
+    );
+}
+
+.menu-grid li {
+    min-width: 0;
+}
+
+.menu-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Sobre */
+.sobre {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 80px 8%;
+    gap: 35px;
+}
+
+.sobre img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.sobre h2 {
+    font-size: clamp(28px, 3vw, 36px);
+}
+
+/* Rodapé */
+footer {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+footer section {
+    min-width: 0;
+}
+
+footer img {
+    max-width: 30px;
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 12px 4%;
+        gap: 12px;
+    }
+
+    header nav {
+        gap: 12px;
+    }
+
+    header nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        gap: 25px;
+        padding: 50px 25px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-stats {
+        gap: 15px;
+    }
+
+    .sobre {
+        padding: 60px 6%;
+    }
+
+    footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+    header {
+        position: relative;
+        flex-direction: column;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    header .logo {
+        font-size: 30px;
+    }
+
+    header nav {
+        width: 100%;
+        gap: 10px 16px;
+    }
+
+    header nav a {
+        font-size: 13px;
+    }
+
+    header > .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Hero */
+    .hero-wrapper {
+        padding-top: 0;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 35px 20px;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .hero-stats li {
+        align-items: center;
+        font-size: 13px;
+    }
+
+    .hero-stats strong {
+        font-size: 21px;
+    }
+
+    .hero img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        height: auto;
+    }
+
+    /* Pratos especiais */
+    .especiais {
+        padding: 50px 18px;
+    }
+
+    .especiais h2 {
+        font-size: 29px;
+    }
+
+    .especiais .fav {
+        font-size: 15px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .menu-grid img {
+        height: 210px;
+    }
+
+    /* Sobre */
+    .sobre {
+        grid-template-columns: 1fr;
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    .sobre img {
+        width: 100%;
+    }
+
+    .sobre h2 {
+        font-size: 29px;
+    }
+
+    /* Chamada */
+    .cta {
+        padding: 55px 20px;
+    }
+
+    .cta h2 {
+        font-size: 28px;
+    }
+
+    .cta p {
+        font-size: 15px;
+    }
+
+    /* Rodapé */
+    footer {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 40px 25px 20px;
+    }
+
+    footer .copy {
+        grid-column: 1;
+    }
+}
