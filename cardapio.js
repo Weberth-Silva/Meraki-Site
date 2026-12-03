@@ -550,8 +550,19 @@ console.log(mensagem);
         return;
     }
 
-   const url =
-    `https://web.whatsapp.com/send?phone=${numero}&text=${encodeURIComponent(mensagem)}`;
+   const mensagemCodificada = encodeURIComponent(mensagem);
+
+const dispositivoMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+let url;
+
+if (dispositivoMobile) {
+    // Celular: direciona para o WhatsApp instalado
+    url = `https://wa.me/${numero}?text=${mensagemCodificada}`;
+} else {
+    // Computador: abre diretamente o WhatsApp Web
+    url = `https://web.whatsapp.com/send?phone=${numero}&text=${mensagemCodificada}`;
+}
 
 window.open(url, "_blank");
 });
