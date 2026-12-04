@@ -56,7 +56,7 @@
                 Escolha seu favorito
             </p>
             <ul class="menu-grid">
-                <li>
+                <li class="produto-home">
                     <img src="img/sushiburguer-camarao.png" alt="imagem do sushi">
                     <!-- <span class="badge">Mais vendido</span> -->
                     <h3>
@@ -68,9 +68,9 @@
                     <strong>
                         R$ 42,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                    <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                <li>
+                <li class="produto-home">
                     <img src="img/joy-passion-fruit.png" alt=" imagem da comida japonesa Joy Passion Fruit">
                     <!-- <span class="badge">Mais vendido</span> -->
                     <h3>
@@ -82,9 +82,9 @@
                     <strong>
                         R$ 26,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                    <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                <li>
+                <li class="produto-home">
                     <img src="img/hot2.0.jpg" alt="imagem da comida japonesa Hot2.0">
                     <h3>
                         Hot 2.0
@@ -95,9 +95,9 @@
                     <strong>
                         R$ 41,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                   <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                <li class="posicao">
+                <li class="posicao produto-home">
                     <img src="img/iron-hawk.png" alt="imagem da comida Iron Hawk">
                     <h3>
                         Iron Hawk 
@@ -108,9 +108,9 @@
                     <strong>
                         R$ 32,00
                     </strong>
-                    <a class="btn" href="#">Pedir</a>
+                   <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                <li>
+                <li class="produto-home">
                     <img src="img/temaki-camarao-crocante.png" alt="Imagem de um Temaki Camarão Crocante">
                     <!-- <span class="badge">Mais vendido</span> -->
                     <h3>
@@ -122,9 +122,9 @@
                     <strong>
                         R$ 39,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                   <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                <li>
+                <li class="produto-home">
                     <img src="img/temaki-lyoto.png" alt="Imagem da comida Temaki Lyoto">
                     <h3>
                         Temaki Lyoto 
@@ -135,9 +135,9 @@
                     <strong>
                         R$ 39,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                   <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                 <li>
+                 <li class="produto-home">
                     <img src="img/bolinho-salmao-crocante.jpg" alt="Imagem de um bolinho de salmão crocante">
                     <!-- <span class="badge">Mais vendido</span> -->
                     <h3>
@@ -149,9 +149,9 @@
                     <strong>
                         R$ 21,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                    <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                <li>
+                <li class="produto-home">
                     <img src="img/joy-filadelfia.png" alt="Imagem do joy filadélfia">
                     <!-- <span class="badge">Mais vendido</span> -->
                     <h3>
@@ -163,9 +163,9 @@
                     <strong>
                         R$ 26,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                   <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
-                 <li>
+                 <li class="produto-home">
                     <img src="img/joy-salmao-semi-grelhado.png" alt="Imagem do joy salmão semi grelhado">
                     <!-- <span class="badge">Mais vendido</span> -->
                     <h3>
@@ -177,7 +177,7 @@
                     <strong>
                         R$ 27,99
                     </strong>
-                    <a href="#" class="btn">Pedir</a>
+                    <button type="button" class="btn btn-pedir-home">Pedir</button>
                 </li>
             </ul>
         </section>
@@ -250,5 +250,233 @@
             </p>
         </footer>
     </main>
+
+
+<!-- BOTÃO FLUTUANTE DO CARRINHO -->
+<button
+    type="button"
+    class="cart-button"
+    onclick="toggleCart()"
+    aria-label="Abrir carrinho">
+
+    🛒
+    <span id="cart-count">0</span>
+
+</button>
+
+
+<!-- CARRINHO DE COMPRAS -->
+<aside class="cart" id="cart">
+
+    <div class="cart-header">
+
+        <h2>Seu Pedido</h2>
+
+        <button
+            type="button"
+            class="cart-close"
+            onclick="toggleCart()"
+            aria-label="Fechar carrinho">
+
+            &times;
+
+        </button>
+
+    </div>
+
+    <ul id="cart-items"></ul>
+
+    <div class="cart-total">
+
+        Total:
+        <strong id="cart-total">R$ 0,00</strong>
+
+    </div>
+    <button
+    type="button"
+    class="btn-finalizar"
+    onclick="finalizarPedido()">
+
+    Finalizar pedido
+
+</button>
+
+    <button
+    type="button"
+    class="btn-cancelar"
+    onclick="cancelOrder()">
+
+    Cancelar pedido
+
+</button>
+
+</aside>
+
+
+<!-- MODAL CHECKOUT -->
+<div class="checkout-modal" id="checkout-modal">
+
+    <div class="checkout-content">
+
+        <div class="checkout-header">
+            <h2>Finalizar Pedido</h2>
+
+            <button
+                type="button"
+                onclick="fecharCheckout()"
+                class="checkout-close">
+                &times;
+            </button>
+        </div>
+
+        <form id="checkout-form">
+
+            <h3>Seus dados</h3>
+
+            <label for="cliente-nome">Nome completo</label>
+            <input
+                type="text"
+                id="cliente-nome"
+                placeholder="Digite seu nome"
+                required>
+
+            <label for="cliente-telefone">Telefone / WhatsApp</label>
+            <input
+                type="tel"
+                id="cliente-telefone"
+                placeholder="(93) 99999-9999"
+                required>
+
+            <h3>Modalidade de atendimento</h3>
+
+            <label for="modalidade">Como deseja receber seu pedido?</label>
+
+            <select id="modalidade" required onchange="alterarModalidade()">
+                <option value="">Selecione</option>
+                <option value="Entrega">Entrega</option>
+                <option value="Retirada">Retirada no restaurante</option>
+                <option value="Mesa">Consumo no restaurante (Mesa)</option>
+            </select>
+
+            <div id="campo-endereco" style="display:none;">
+
+                <h3>Endereço de entrega</h3>
+
+                <label for="cliente-endereco">Rua / Avenida</label>
+                <input type="text" id="cliente-endereco" placeholder="Nome da rua">
+
+                <label for="cliente-numero">Número</label>
+                <input type="text" id="cliente-numero" placeholder="Número da residência">
+
+                <label for="cliente-bairro">Bairro</label>
+                <input type="text" id="cliente-bairro" placeholder="Seu bairro">
+
+                <label for="cliente-complemento">Complemento / Referência</label>
+                <input type="text" id="cliente-complemento" placeholder="Casa, apartamento, ponto de referência">
+
+            </div>
+
+            <div id="campo-mesa" style="display:none;">
+
+                <h3>Identificação da mesa</h3>
+
+                <label for="numero-mesa">Número da mesa</label>
+                <input type="text" id="numero-mesa" placeholder="Ex.: Mesa 05">
+
+            </div>
+
+            <h3>Forma de pagamento</h3>
+
+            <label for="pagamento">Como deseja pagar?</label>
+
+            <select id="pagamento" required onchange="alterarPagamento()">
+                <option value="">Selecione</option>
+                <option value="PIX">PIX</option>
+                <option value="Dinheiro">Dinheiro</option>
+                <option value="Cartão de crédito">Cartão de crédito</option>
+                <option value="Cartão de débito">Cartão de débito</option>
+            </select>
+
+            <div id="campo-troco" style="display:none;">
+
+                <label for="valor-troco">Troco para quanto?</label>
+
+                <input
+                    type="number"
+                    id="valor-troco"
+                    min="0"
+                    step="0.01"
+                    placeholder="Ex.: 100,00">
+
+            </div>
+
+            <label for="observacao-pedido">Observações do pedido</label>
+
+            <textarea
+                id="observacao-pedido"
+                rows="3"
+                placeholder="Alguma observação adicional?"></textarea>
+
+            <div class="checkout-resumo">
+
+                <h3>Resumo do pedido</h3>
+
+                <div id="checkout-itens"></div>
+
+                <p>
+                    Total:
+                    <strong id="checkout-total">R$ 0,00</strong>
+                </p>
+
+            </div>
+
+            <button type="submit" class="btn-whatsapp">
+                Confirmar pedido pelo WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- MODAL DE PRODUTO -->
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">×</span>
+
+        <img id="modal-img" alt="Imagem do produto">
+
+        <h3 id="modal-title"></h3>
+
+        <p id="modal-desc"></p>
+
+        <strong id="modal-price"></strong>
+
+        <div class="quantidade">
+
+            <button type="button" onclick="changeQty(-1)">-</button>
+
+            <span id="qty">1</span>
+
+            <button type="button" onclick="changeQty(1)">+</button>
+
+        </div>
+
+        <button
+            type="button"
+            class="btn-add"
+            onclick="addToCart()">
+            Adicionar ao pedido
+        </button>
+
+    </div>
+
+</div>
+
+   <script src="compra-home.js"></script>
 </body>
-</ht
+</html>
