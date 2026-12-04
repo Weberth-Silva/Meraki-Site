@@ -1190,3 +1190,11 @@ header.header .menu-categorias::-webkit-scrollbar {
         display: none !important;
     }
 }
+
+
+/* CARRINHO SOBRE O HEADER NO MOBILE */
+@media (max-width: 600px) {
+    .cart {
+        z-index: 2500 !important;
+    }
+}
