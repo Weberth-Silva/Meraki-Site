@@ -942,3 +942,85 @@ section h4 {
         font-size: 21px;
     }
 }
+
+
+/* =====================================
+   RESPONSIVIDADE DO CABEÇALHO
+   CARDÁPIO MERAKI
+===================================== */
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    header.header {
+        position: relative;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .logo-esquerda,
+    .logo-direita {
+        font-size: 28px;
+    }
+
+    .menu-categorias {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 22px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 10px 5px;
+        scrollbar-width: thin;
+    }
+
+    #search {
+        width: min(220px, 40%);
+    }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+
+    header.header {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .logo-esquerda,
+    .logo-direita {
+        font-size: 30px;
+    }
+
+    .menu-categorias {
+        order: 0;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 20px;
+        padding: 10px 5px;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .menu-categorias a {
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    #search {
+        order: 1;
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .btn-login {
+        order: 2;
+        width: 100%;
+        max-width: 350px;
+        padding: 10px;
+    }
+}
